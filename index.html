@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <style>
+        /* Base Reset & Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background: #ffffff;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #007bff;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #007bff;
+        }
+
+        /* Hero Section */
+        header {
+            padding: 150px 0 80px 0;
+            background: linear-gradient(135deg, #ffffff 0%, #e9ecef 100%);
+            text-align: center;
+        }
+        header h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #111;
+        }
+        header p {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            background: #007bff;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #0056b3;
+        }
+
+        /* Section Settings */
+        section {
+            padding: 80px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #007bff;
+            margin: 10px auto 0 auto;
+        }
+
+        /* Projects Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .project-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-img {
+            width: 100%;
+            height: 200px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+        }
+        .project-info {
+            padding: 20px;
+        }
+        .project-info h3 {
+            margin-bottom: 10px;
+        }
+        .project-info p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Resume Layout */
+        .resume-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .resume-section {
+            margin-bottom: 30px;
+        }
+        .resume-section h3 {
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+        .resume-item {
+            margin-bottom: 20px;
+        }
+        .resume-item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .resume-item-company {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        .resume-actions {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header id="home">
+        <div class="container">
+            <h1>Hi, I'm Kannan N</h1>
+            <p>Software Developer | Java • Python • Web Development</p>
+            <a href="#resume" class="btn">View My Resume</a>
+        </div>
+    </header>
+
+    <!-- Projects Grid Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Work</h2>
+            <div class="projects-grid">
+               
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img">Project Image Placeholder</div>
+                    <div class="project-info">
+                        <h3>File Destroyer</h3>
+                        <p>Python-based secure file destruction application. Permanently deletes files by overwriting them with random bits before removal.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img">Project Image Placeholder</div>
+                    <div class="project-info">
+                        <h3>Smart Motion Detection & Telegram Alert System</h3>
+                        <p>Python-based secure file destruction application. Permanently deletes files by overwriting them with random bits before removal.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-img">Project Image Placeholder</div>
+                    <div class="project-info">
+                        <h3>Currently Developing</h3>
+                        <p>Python-based secure file destruction application. Permanently deletes files by overwriting them with random bits before removal.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Resume Section -->
+    <section id="resume" style="background-color: #f1f3f5;">
+        <div class="container">
+            <h2 class="section-title">My Resume</h2>
+           
+            <!-- PDF Download Trigger -->
+            <div class="resume-actions">
+                <a href="your-resume-file.pdf" download="Your_Name_Resume.pdf" class="btn">Download Full PDF Resume</a>
+            </div>
+
+            <!-- Native HTML Resume for SEO & Easy Recruiter Reading -->
+            <div class="resume-layout">
+               
+                <!-- Work Experience Area -->
+                <div class="resume-section">
+                    <h3>Work Experience</h3>
+                   
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <span>Senior Role Title</span>
+                            <span>2024 - Present</span>
+                        </div>
+                        <div class="resume-item-company">Company Name / City, State</div>
+                        <p>Led a core initiative that improved application speed by 20%. Collaborated cross-functionally with team members to ship high-quality products ahead of schedule.</p>
+                    </div>
+
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <span>Junior Role Title</span>
+                            <span>2022 - 2024</span>
+                        </div>
+                        <div class="resume-item-company">Previous Company / City, State</div>
+                        <p>Managed regular database asset maintenance. Built and optimized internal system dashboards using HTML, CSS, and modern API infrastructures.</p>
+                    </div>
+                </div>
+
+                <!-- Education Area -->
+                <div class="resume-section">
+                    <h3>Education</h3>
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <span>M.Tech Computer Science and Engineering</span>
+                            <span>Expected 2028</span>
+                        </div>
+                        <div class="resume-item-company">VIT-AP University | CGPA: 7.0/10</div>
+                    </div>
+                </div>
+
+                <!-- Skills Area -->
+                <div class="resume-section">
+                    <h3>Technical Skills</h3>
+                    <p><strong>Programming:</strong> Java, Python, C++, JavaScript, SQL<br><strong>Web:</strong> HTML5, CSS3, Bootstrap, React<br><strong>Databases:</strong> MySQL, MongoDB</p>
+                    <p><strong>Tools:</strong> Git, GitHub, VS Code, Eclipse</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
